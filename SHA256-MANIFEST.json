@@ -1,0 +1,220 @@
+{
+  "sourceCommit": "7d9e1f408d169efc3910b3e553e8d5ce893d9570",
+  "release": "V18",
+  "count": 53,
+  "totalBytes": 97862744,
+  "files": {
+    "art/native-duel/horse-dapple.glb": {
+      "bytes": 1853276,
+      "sha256": "aca53f9ca5d26a7be34ae88c71cb8fe21db64d6d068d0e04023f6e5f97621bc9"
+    },
+    "art/native-duel/weapon-fan.glb": {
+      "bytes": 2111248,
+      "sha256": "acc70415d317cd2a1312e9e971db028915da8dc4d946638bb4ae0c0316984fe8"
+    },
+    "art/native-duel/weapon-green_dragon.glb": {
+      "bytes": 2292704,
+      "sha256": "0e19c6291e6fc8a714de6b3ead7b16955f7b65e9b01df87a5dbe250379bb6c69"
+    },
+    "art/native-duel/weapon-bow.glb": {
+      "bytes": 2203340,
+      "sha256": "f8b28062ab825d17a74d6b8fba19253cf413c84530fbfdf936717c7849656532"
+    },
+    "art/native-duel/horse-chestnut.glb": {
+      "bytes": 1770076,
+      "sha256": "2dd69b1388e09740120f8213a67fa5de1d2aac1b397030c4ca86a9ed00b76184"
+    },
+    "art/native-duel/weapon-guding.glb": {
+      "bytes": 2264612,
+      "sha256": "08b3a007336564b49ab5f55f10da1d60a11a613eadd3fc248db0fdceaf36af33"
+    },
+    "art/native-duel/hist-f-16.glb": {
+      "bytes": 2273596,
+      "sha256": "73cd2099ffdaaaf9368a54c4284b494cf155cf1d89ef2af196ad24cc87216cf0"
+    },
+    "art/native-duel/horse-goguryeo.glb": {
+      "bytes": 1844916,
+      "sha256": "fac3571f974bd5d3129b04386ee9eb7efcec6c5699249b1001edeb0b51c2dd04"
+    },
+    "art/native-duel/generic-f01.glb": {
+      "bytes": 2289020,
+      "sha256": "36e5e51cf4d4248c9ea227169946816d4729cf34a96a8e170ba2db415c7d6fd7"
+    },
+    "art/native-duel/ko-gwanggaeto.glb": {
+      "bytes": 2054060,
+      "sha256": "428307bd72fd00efe192d8b9e153177db348a442082966e711f82fa45a838670"
+    },
+    "art/native-duel/weapon-fangtian.glb": {
+      "bytes": 2097716,
+      "sha256": "3201b12816a35bf0d34ebc7426aa3554df02e44777db7ee3649705e324634e90"
+    },
+    "art/native-duel/generic-f02.glb": {
+      "bytes": 2290608,
+      "sha256": "0aa0794b8f521b69c4396dc6a194f077cbd6f20122066b12b0876ef7187f8205"
+    },
+    "art/native-duel/generic-m02.glb": {
+      "bytes": 2242180,
+      "sha256": "0f2320f230b54d4dde73a8b066a7386c01de41bc29792546a3976aac54b87eea"
+    },
+    "art/native-duel/generic-ko-m.glb": {
+      "bytes": 2259104,
+      "sha256": "6e6ee226e6ab463017725d0882f40015758a71cab1e9bb80c4a47f7f0db15fa0"
+    },
+    "art/native-duel/weapon-longdan.glb": {
+      "bytes": 137580,
+      "sha256": "854d39f30ec2421e717979d03f199901e7cac8141dbe815eb13d7ef8e582b4b7"
+    },
+    "art/native-duel/weapon-heaven_sword.glb": {
+      "bytes": 1735536,
+      "sha256": "d3baefe6c08502c8e47f810a55899d57434cb6b266711ac407778b67d71065b8"
+    },
+    "art/native-duel/weapon-iron_spear.glb": {
+      "bytes": 1719312,
+      "sha256": "59d3d1d9bba9f482b9337a0f32bba1888cc0a596d99fc6ff9ae0be3464122870"
+    },
+    "art/native-duel/weapon-serpent_spear.glb": {
+      "bytes": 122692,
+      "sha256": "3c5b5fd46b949b60d0c59f3bd68617ea679a3b563913d061853f0d724f8bc21f"
+    },
+    "art/native-duel/o163.glb": {
+      "bytes": 1461400,
+      "sha256": "8444f564e272a59feacdb0fd67de3396a6cdebae9b02be13211c74de4556cbf4"
+    },
+    "art/native-duel/horse-red-hare.glb": {
+      "bytes": 2130184,
+      "sha256": "e6bd049faabee5fc982d6dd5ca742c25ec66d0db55d856086e10979e76055e4f"
+    },
+    "art/native-duel/horse-white.glb": {
+      "bytes": 1803412,
+      "sha256": "52d7ed36c5160b51eecd272a33a2a4ae59beda250f36b53132cd8e30122acb22"
+    },
+    "art/native-duel/generic-m01.glb": {
+      "bytes": 2189212,
+      "sha256": "5d5d3eef003a46ab20236c94085f4570de0d5c62fa0ea68e11eb37dcb46ce10f"
+    },
+    "art/native-duel/weapon-sword.glb": {
+      "bytes": 2355888,
+      "sha256": "4cd23aabd32b675e8030327e97f73918e5dd922c2fd8505f4f16af387319aa78"
+    },
+    "art/native-duel/ko-kim-yusin.glb": {
+      "bytes": 2119344,
+      "sha256": "b6b5be39c0595f746feab91a51e3eacb71ef9a5a3706f9d456687a76e698b453"
+    },
+    "art/native-duel/o113.glb": {
+      "bytes": 1492528,
+      "sha256": "fedc57f594b941b1ea912b36ccf53633b88bdccb843de1e77f41db2796e35838"
+    },
+    "art/native-duel/weapon-arrow.glb": {
+      "bytes": 19112,
+      "sha256": "8affd07e7a2f36f6d63f28560e0534b5e7448c6d7bfbfdff2793d390ff0bc847"
+    },
+    "art/native-duel/weapon-spear.glb": {
+      "bytes": 126292,
+      "sha256": "55b3898d18c1069819c5aa491372dc08e289593b519aea3a76ad82fd0f0cd3ea"
+    },
+    "art/native-duel/horse-bay.glb": {
+      "bytes": 1712308,
+      "sha256": "5b136548601d4a806379843309cec8ac821f91f2946dca3b6917564958f9df9c"
+    },
+    "art/native-duel/o30.glb": {
+      "bytes": 1451168,
+      "sha256": "19c0ea1ab11ba773293949dc2c431053e3fd62fbabe7c4f324db6c85bf98b00c"
+    },
+    "art/native-duel/o120.glb": {
+      "bytes": 1857968,
+      "sha256": "f1a2ae693b9406bdf45b403f3688d878ebf4c6293c1fe42114be807f7531fe63"
+    },
+    "art/native-duel/weapon-maek_bow.glb": {
+      "bytes": 1384696,
+      "sha256": "7e18922d1eff0763c849a31b85c6cb0c9597c18cbeb6c973c9dcad251f4d01bc"
+    },
+    "art/native-duel/o74.glb": {
+      "bytes": 2218252,
+      "sha256": "2786d55b6ad7177528ac2cac900dfa7ed1e44e9424dd614691fc0bd5d99b1402"
+    },
+    "art/native-duel/o108.glb": {
+      "bytes": 2165984,
+      "sha256": "5d09a0101625cac97a8ddec58829924af838eac3db43caab26383623fddbb3ca"
+    },
+    "art/native-duel/o77.glb": {
+      "bytes": 2275584,
+      "sha256": "98fd2bbc28de08d6d6db200f1d406dde5d6e07a86b434b2d5cee1a53624fdfac"
+    },
+    "art/native-duel/o79.glb": {
+      "bytes": 2175624,
+      "sha256": "9b5c5767393c2cb39d91e6ec0b3d3d15083405c50f1e19c026edc93bc4a44823"
+    },
+    "art/native-duel/weapon-feather_fan.glb": {
+      "bytes": 2156388,
+      "sha256": "a5c6f36d1f5af7e195abc18735805ee4bcf0a8090acdff6b3ec4fe9a8d7d56bf"
+    },
+    "art/native-duel/horse-dun.glb": {
+      "bytes": 1835176,
+      "sha256": "d2ce3706742c582e9d0ff2375ad2a6a2dfe0b9c180676b2bf0afc431d781a694"
+    },
+    "art/native-duel/horse-palomino.glb": {
+      "bytes": 1817084,
+      "sha256": "f68abef3d06768ace7e1e78d975413ad9e0dcfe8e99897005906ff5b11ea1554"
+    },
+    "art/native-duel/horse-piebald.glb": {
+      "bytes": 1685892,
+      "sha256": "3f4cda7ee1f420d4910fa0e2b2a0499a0be4438532a804d3f8b9594d423d98f3"
+    },
+    "art/native-duel/o103.glb": {
+      "bytes": 2075744,
+      "sha256": "0b5124cf59a0c8e6fcb2476c159a7289665caa5d0ba0b270a14a5a1bd780a095"
+    },
+    "art/native-duel/o138.glb": {
+      "bytes": 1978932,
+      "sha256": "d3dff04696c22920764752ca8b6d14c3ac36c924af96540d8c96be71fff72057"
+    },
+    "art/native-duel/horse-jueying.glb": {
+      "bytes": 1774388,
+      "sha256": "7378132ff243993a635511ec14165ba17225bc4cc3fc8fa89025249ce1fb4cc6"
+    },
+    "art/native-duel/fictional-f01.glb": {
+      "bytes": 1977244,
+      "sha256": "449bba9e1e5cd0fbf9c8ed903203d8a435ea942a0cf95d783081e679881b20a1"
+    },
+    "art/native-duel/hist-f-07.glb": {
+      "bytes": 2201516,
+      "sha256": "a51489fe4fbd925ff13d568f1b2de6b4f6162d9683edeeb115f736903ac0cf4e"
+    },
+    "art/native-duel/weapon-halberd.glb": {
+      "bytes": 2354344,
+      "sha256": "35e0e2fd1e269a7067d4b4e11390c3635025c8149d90ede604215a51c29bc3fa"
+    },
+    "art/native-duel/horse-mongol.glb": {
+      "bytes": 1746040,
+      "sha256": "6db9fb33e8d2068b743c263083f6fa423f49a2274047749762748628cbae1579"
+    },
+    "art/native-duel/horse-ferghana.glb": {
+      "bytes": 1916884,
+      "sha256": "d3d85705839ca6714c1baa40903f5a681b08732cc9fe66768ac22c5f4a935919"
+    },
+    "art/native-duel/horse-gray.glb": {
+      "bytes": 1813476,
+      "sha256": "5b6836868e36d03e619aad5451f98d8841439f49d3a1448c370875367c04988b"
+    },
+    "art/native-duel/horse-pony.glb": {
+      "bytes": 1726232,
+      "sha256": "c025187e2f88fea7a50ef4d9635193416f13c40aaf0d993a5c5135841552d078"
+    },
+    "art/native-duel/horse-black.glb": {
+      "bytes": 1780760,
+      "sha256": "40a01509c636b85ab88a98e773fac8877d30374b61d4d596eff4e717f4fc082e"
+    },
+    "art/native-duel/ko-eulji.glb": {
+      "bytes": 1932464,
+      "sha256": "67e614b980b4d35efe3a61ae1e407507e535015ab026903279a84c0f58603877"
+    },
+    "art/native-duel/ko-seondeok.glb": {
+      "bytes": 2479364,
+      "sha256": "a9b8421764d63b3dac22562f76544508941d4074ff3e30a58885d58556e1bdcc"
+    },
+    "art/native-duel/ko-queen-u.glb": {
+      "bytes": 2110284,
+      "sha256": "d3d314dce40da4755022d446cccd8e8855aa8c158b0ae1b055bd58dceb536bda"
+    }
+  }
+}
